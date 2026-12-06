@@ -48,7 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="min-h-dvh">
         <noscript>
-          <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WMV2DQ9G" height="0" width="0" style={{ display: "none", visibility: "hidden" }} />
+          <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-53MLQDVD" height="0" width="0" style={{ display: "none", visibility: "hidden" }} />
         </noscript>
         {children}
         {/* Google Tag Manager / Analytics */}
@@ -58,7 +58,7 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`}
         </Script>
-        <Script src="https://www.googletagmanager.com/gtm.js?id=GTM-WMV2DQ9G" strategy="afterInteractive" />
+        <Script src="https://www.googletagmanager.com/gtm.js?id=GTM-53MLQDVD" strategy="afterInteractive" />
       </body>
     </html>
   );
