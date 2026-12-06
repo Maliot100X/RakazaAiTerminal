@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Anybody, Dela_Gothic_One, Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { SITE_TAGLINE } from "@/lib/site";
 import { PROD_URL } from "@/lib/share";
@@ -45,7 +46,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {/* eslint-disable-next-line @next/next/no-sync-scripts */}
         <script src="/theme.js" />
       </head>
-      <body className="min-h-dvh">{children}</body>
+      <body className="min-h-dvh">
+        <noscript>
+          <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WMV2DQ9G" height="0" width="0" style={{ display: "none", visibility: "hidden" }} />
+        </noscript>
+        {children}
+        {/* Google Tag Manager / Analytics */}
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`}
+        </Script>
+        <Script src="https://www.googletagmanager.com/gtm.js?id=GTM-WMV2DQ9G" strategy="afterInteractive" />
+      </body>
     </html>
   );
 }

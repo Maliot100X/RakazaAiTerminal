@@ -29,15 +29,15 @@ const connectSrc = [
 
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com https://*.googletagmanager.com`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https:",
   "media-src 'self' blob: https:",
   "font-src 'self' data:",
-  `connect-src ${connectSrc} blob: data:`,
+  `connect-src ${connectSrc} https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com blob: data:`,
   "worker-src 'self' blob:",
   // /live: BEA's real kit live stream watch page (her own HLS player) is framed on the stage
-  "frame-src 'self' https://live.13-62-148-110.sslip.io",
+  "frame-src 'self' https://live.13-62-148-110.sslip.io https://www.googletagmanager.com",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
