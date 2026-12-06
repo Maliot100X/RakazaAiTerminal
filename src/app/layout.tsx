@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   title: { default: "Rakaza", template: "%s · Rakaza" },
   description: "Rakaza: an AI character on Solana that talks, keeps a daily diary and risk-checks pump.fun coins.",
   applicationName: "Rakaza",
+  verification: { google: "ZwRZKOU5lRuAd2RGYFjWXI85feh9E7BNMTfkmIJrv08" },
   // Indexing: public pages are crawlable. Owner pages set their own noindex in (dash)/layout.tsx and robots.txt blocks them.
   openGraph: { type: "website", siteName: "Rakaza", title: "Rakaza", description: SITE_TAGLINE },
   twitter: { card: "summary_large_image", title: "Rakaza", description: SITE_TAGLINE },
